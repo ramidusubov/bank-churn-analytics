@@ -51,7 +51,7 @@ Lessons that shaped the modelling:
 
 ## 🚀 Run locally
 ```bash
-git clone https://github.com/<your-username>/bank-churn-analytics.git
+git clone https://github.com/ramidusubov/bank-churn-analytics.git
 cd bank-churn-analytics
 pip install -r requirements.txt
 streamlit run app.py
